@@ -1,0 +1,703 @@
+2026-04-26 11:43:27,673 - BankingAgent - INFO - Session test_math - User: Calculate 5% interest on 1000 for 2 years.
+2026-04-26 11:43:28,544 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 11:43:29,534 - BankingAgent - INFO - Session test_math - Agent: To calculate the interest on ₹1000 at a 5% interest rate for 2 years, we need to determine whether you want simple interest or compound interest. 
+
+- **Simple Interest** is calculated using the formula: 
+  \[
+  \text{Simple Interest} = \frac{\text{Principal} \times \text{Rate} \times \text{Time}}{100}
+  \]
+
+- **Compound Interest** is calculated using the formula: 
+  \[
+  \text{Compound Interest} = \text{Principal} \times \left(1 + \frac{\text{Rate}}{100}\right)^{\text{Time}} - \text{Principal}
+  \]
+
+Please let me know which type of interest you would like to calculate.
+2026-04-26 11:57:00,642 - BankingAgent - INFO - Session terminal_user_session - User: I want to forecast my financial needs. My goal is for my son education expences
+2026-04-26 11:57:01,323 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 11:57:02,090 - BankingAgent - INFO - Session terminal_user_session - Agent: To help you forecast your financial needs for your son's education expenses, I'll need some information from you:
+
+1. Current savings amount you have set aside for this goal.
+2. Monthly contribution you plan to make towards this goal.
+3. Expected annual return rate on your savings/investments.
+4. Time horizon (in years) until you need the funds for your son's education.
+
+Once you provide these details, I can assist you with a financial forecast.
+2026-04-26 12:58:38,245 - BankingAgent - INFO - Session terminal_user_session - User: I want a financial advice to forecast for my son education expenses
+2026-04-26 12:58:39,124 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 12:58:39,983 - BankingAgent - INFO - Session terminal_user_session - Agent: I can help you with a financial forecast for your son's education expenses. To provide an accurate forecast, I'll need the following information:
+
+1. Current savings you have set aside for education.
+2. Monthly contribution you plan to make towards this goal.
+3. Expected annual return rate on your savings/investments.
+4. Time horizon (in years) until you need the funds for education.
+
+Once you provide these details, I can assist you further.
+2026-04-26 12:59:48,357 - BankingAgent - INFO - Session terminal_user_session - User: currently i have saved 3 lakhs monthly i can contribute around 10000 . I want the highest return around 15 % and 3 years is my timeline
+2026-04-26 12:59:49,194 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 12:59:50,228 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 12:59:52,236 - BankingAgent - INFO - Session terminal_user_session - Agent: Based on your inputs, here's a financial forecast for your son's education expenses:
+
+1. **Current Savings**: ₹3,00,000
+2. **Monthly Contribution**: ₹10,000
+3. **Expected Annual Return Rate**: 15%
+4. **Time Horizon**: 3 years
+
+### Calculation:
+- **Compound Interest on Current Savings**: ₹1,56,262.50 over 3 years.
+- **Total Contributions Over 3 Years**: ₹10,000 * 36 months = ₹3,60,000
+
+### Total Future Value:
+- **Future Value of Current Savings**: ₹3,00,000 + ₹1,56,262.50 = ₹4,56,262.50
+- **Total Contributions**: ₹3,60,000
+
+**Total Amount Available for Education**: ₹4,56,262.50 + ₹3,60,000 = ₹8,16,262.50
+
+This forecast assumes that the return rate remains constant and contributions are made regularly. Adjustments may be needed based on actual market conditions and any changes in your financial situation.
+2026-04-26 13:00:57,554 - BankingAgent - INFO - Session terminal_user_session - User: can you suggest me the right plan for me to invest for my goal
+2026-04-26 13:00:58,503 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 13:01:28,128 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 13:01:34,788 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 13:01:36,848 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 13:01:37,013 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 13:01:37,024 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 13:01:37,730 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 13:01:38,776 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 13:01:40,928 - BankingAgent - INFO - Session terminal_user_session - Agent: Based on the information from our banking documents, here are some investment options you might consider for achieving a 15% return for your son's education expenses:
+
+1. **Public Provident Fund (PPF)**:
+   - Interest Rate: 8% per annum (compounded yearly).
+   - Minimum Investment: ₹500 per year.
+   - Maximum Investment: ₹70,000 per year.
+   - Tax Benefits: Deposits qualify for deduction under Sec. 80C of the IT Act, and interest is tax-free.
+   - Withdrawal: Permissible every year from the 7th financial year.
+   - Loan Facility: Available from the 3rd financial year.
+
+2. **Kisan Vikas Patra (KVP)**:
+   - Interest Rate: 8.4% (compounded yearly).
+   - Investment: No limit on investment.
+   - Money doubles in 8 years and 7 months.
+   - Available in various denominations and can be purchased at post offices.
+
+These options provide relatively stable returns but may not reach the 15% target. For higher returns, you might consider equity mutual funds or stocks, which involve higher risk but can potentially offer higher returns. It's important to assess your risk tolerance and consult with a financial advisor to tailor an investment strategy that aligns with your goals and risk appetite.
+2026-04-26 13:11:02,328 - BankingAgent - INFO - Session terminal_user_session - User: I want a product for investment purpose
+2026-04-26 13:11:03,738 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 13:11:04,355 - BankingAgent - INFO - Session terminal_user_session - Agent: To assist you with finding an investment product, could you please provide more details about your investment goals? Specifically, I need to know:
+
+1. Your current savings amount.
+2. The monthly contribution you plan to make.
+3. The expected rate of return.
+4. Your investment time horizon (how long you plan to invest).
+
+This information will help me suggest the most suitable investment product for you.
+2026-04-26 13:12:41,704 - BankingAgent - INFO - Session terminal_user_session - User: my goal is to save for my children education. I can contribute monthly around 20000 . I dont know the rate of return. the time horizon is like 10 years from here. She likes to do MBBS course
+2026-04-26 13:12:42,372 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 13:13:12,984 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 13:13:17,937 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 13:13:19,748 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 13:13:20,039 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 13:13:20,050 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 13:13:20,774 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 13:13:21,597 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 13:13:23,661 - BankingAgent - INFO - Session terminal_user_session - Agent: For saving towards your child's education, ABC Bank offers several investment options that you might consider. Here are some options:
+
+1. **Tax Saving Fixed Deposits**: These are fixed deposits with a lock-in period, offering a stable return. They are relatively low-risk but have a fixed interest rate.
+
+2. **National Savings Certificates (NSC)**: This is a government-backed savings bond, primarily used for small savings and income tax savings in India. It offers a fixed return and is considered low-risk.
+
+3. **Wealth Management Services**: If you are looking for a more tailored investment strategy, you might consider wealth management services. These services can help you create a diversified investment portfolio that aligns with your long-term goals, such as funding your child's education.
+
+Please note that investing involves risks, and it's important to have an emergency fund and insurance in place before committing to an investment plan. If you need further assistance or a detailed financial forecast, please provide the expected rate of return, or I can help you estimate it based on typical market returns.
+2026-04-26 13:15:00,550 - BankingAgent - INFO - Session terminal_user_session - User: you have not suggested any products rather than asking me to pick some. I want the correct product rather than me picking the product
+2026-04-26 13:15:01,501 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 13:15:02,334 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 13:15:03,113 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 13:15:05,587 - BankingAgent - INFO - Session terminal_user_session - Agent: Based on the information available, here are some investment products offered by ABC Bank that you might consider for your child's education:
+
+1. **Sukanya Samriddhi Yojana (SSY)**: This is a government-backed savings scheme specifically for girl children under the age of 10. It offers an interest rate of 8.2% and matures when the girl reaches the age of 21. It's a low-risk investment option.
+
+2. **Mutual Funds**: You can invest in mutual funds through Systematic Investment Plans (SIPs) or lump sum investments. These are market-linked products and can vary in risk depending on whether they are equity or debt funds. They offer the potential for higher returns but come with higher risk.
+
+3. **Sovereign Gold Bonds (SGB)**: These bonds offer a fixed interest rate of 2.5% plus the appreciation in gold prices. They have an 8-year tenure and tax-free capital gains at maturity. This is a low-risk investment option.
+
+4. **Portfolio Management Services (PMS)**: For a more tailored investment strategy, you might consider PMS, which provides professional management of your investments to align with your long-term goals.
+
+Please note that investing involves risks, and it's important to have an emergency fund and insurance in place before committing to an investment plan. If you need further assistance or a detailed financial forecast, please provide the expected rate of return, or I can help you estimate it based on typical market returns.
+2026-04-26 13:16:09,313 - BankingAgent - INFO - Session terminal_user_session - User: you are not able to answer my query and giving wrong and inproper answers
+2026-04-26 13:16:10,109 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 13:16:12,323 - BankingAgent - INFO - Session terminal_user_session - Agent: I apologize for any confusion. Let me clarify and provide you with a more precise suggestion.
+
+ABC Bank offers a variety of investment products, but it's important to match the product to your specific needs and risk tolerance. Since you are looking to save for your child's education over a 10-year horizon, here are some options that might be suitable:
+
+1. **Child Education Savings Plan**: If ABC Bank offers a specific savings plan designed for child education, this would be an ideal choice. These plans often come with benefits like insurance coverage and flexible investment options.
+
+2. **Recurring Deposit (RD)**: This is a low-risk option where you can contribute a fixed amount monthly. It offers a fixed interest rate, providing a predictable return.
+
+3. **Balanced Mutual Funds**: These funds invest in a mix of equities and debt, offering a balance between risk and return. They are suitable for medium to long-term goals like education.
+
+4. **Fixed Deposits (FD)**: If you prefer a low-risk investment, a fixed deposit with a competitive interest rate might be suitable. It provides guaranteed returns over the investment period.
+
+Please note that the availability of these products may vary, and it's important to consider the risk involved with each investment. If you need more specific information about a particular product, I can search our banking documents for detailed descriptions and terms.
+2026-04-26 14:11:39,342 - BankingAgent - INFO - Session terminal_user_session - User: Give me the highest interst product for me to invest
+2026-04-26 14:11:40,231 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:12:09,623 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:12:23,756 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:12:27,161 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:12:27,303 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 14:12:27,315 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 14:12:27,942 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:12:28,842 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:12:30,155 - BankingAgent - INFO - Session terminal_user_session - Agent: Based on the information from our banking documents, one of the highest interest investment products available is government securities, which offer an annualized return of approximately 18.06%, along with a half-yearly interest payment at 12% on the face value. 
+
+Government securities are advantageous due to their liquidity, allowing easy entry and exit, and they are more beneficial if held to maturity. However, it's important to note that while government securities are generally considered low-risk, they are subject to interest rate risk and inflation risk.
+
+If you are interested in exploring this option further, please let me know, and I can provide more details or assist with any other queries you might have.
+2026-04-26 14:14:25,731 - BankingAgent - INFO - Session terminal_user_session - User: list down the products available in your bank
+2026-04-26 14:14:26,671 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:14:27,479 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:14:28,326 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:14:31,452 - BankingAgent - INFO - Session terminal_user_session - Agent: ABC Bank offers a variety of investment and savings products. Here's a list of some of the key products available:
+
+### Savings & Current Accounts:
+1. **Elite Savings**: 
+   - Interest Rate: 4.00% p.a.
+   - Minimum Balance: ₹10,000
+   - Key Highlight: 5 free ATM withdrawals/month.
+
+2. **Youth Saver**:
+   - Interest Rate: 3.50% p.a.
+   - Minimum Balance: ₹0
+   - Key Highlight: For students under 25; includes free Debit Card.
+
+3. **Senior Privilege**:
+   - Interest Rate: 4.50% p.a.
+   - Minimum Balance: ₹5,000
+   - Key Highlight: Doorstep banking; health check-up discounts.
+
+4. **Shakti Savings** (Women-Specific):
+   - Interest Rate: 4.25% p.a.
+   - Minimum Balance: ₹5,000
+   - Key Highlight: Cashback on fashion & dining; accidental insurance.
+
+5. **Salary Premium** (Corporate):
+   - Interest Rate: 3.50% - 4.00% p.a.
+   - Minimum Balance: ₹0
+   - Key Highlight: Zero-balance account; Personal Accident Cover up to ₹50 Lakh.
+
+6. **NRE/NRO Savings** (Non-Resident):
+   - Interest Rate: 3.00% - 3.50% p.a.
+   - Minimum Balance: ₹10,000
+   - Key Highlight: Tax-free interest in India (NRE); easy repatriation of funds.
+
+7. **Private Banking** (High Net Worth):
+   - Interest Rate: 4.00% p.a.
+   - Minimum Balance: ₹15,00,000+
+   - Key Highlight: Dedicated Relationship Manager; lifestyle concierge services.
+
+8. **Trade Current** (Business):
+   - Interest Rate: 0.00% p.a.
+   - Minimum Balance: ₹50,000
+   - Key Highlight: 50 free cheque leaves/month; bulk payment tools.
+
+### Investment Products:
+1. **Mutual Funds**: Various options available with different risk levels and returns.
+2. **Exchange Traded Funds (ETFs)**: Traded on stock exchanges, offering diversified exposure.
+3. **Government Securities**: Offering a high annualized return with half-yearly interest payments.
+
+Please note that each product comes with its own set of risks and benefits. If you need more detailed information about any specific product or assistance in choosing the right one for your needs, feel free to ask!
+2026-04-26 14:36:54,545 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:37:24,199 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:37:24,915 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 400 Bad Request"
+2026-04-26 14:52:03,897 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:52:47,919 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:53:17,225 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:53:21,657 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:53:23,479 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:53:23,625 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 14:53:23,638 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 14:53:24,572 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:53:25,433 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:56:42,719 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:57:29,394 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:57:58,745 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:58:04,308 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:58:06,285 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:58:06,431 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 14:58:06,443 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 14:58:07,059 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 14:58:07,907 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 14:58:09,959 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:00:04,783 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:01:10,605 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:01:24,227 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:01:25,999 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:02:17,710 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:02:18,728 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:03:16,493 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:03:17,416 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:05:14,496 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:05:16,944 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:06:34,726 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:07:03,715 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:07:07,206 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:07:09,387 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:07:09,512 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 17:07:09,524 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 17:07:09,762 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 400 Bad Request"
+2026-04-26 17:15:23,291 - BankingAgent - INFO - Session-specific feedback updated: should not give different values each time on math calculations
+2026-04-26 17:22:22,195 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-04-26 17:30:19,901 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:30:55,246 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:31:00,177 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:31:02,343 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:31:02,974 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 17:31:04,593 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 17:31:05,577 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:31:06,656 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:32:31,264 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:32:31,894 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:32:32,719 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:33:31,050 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:33:31,753 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:33:33,102 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:33:34,570 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:36:05,364 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:37:04,778 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:37:46,936 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:38:26,092 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:38:53,713 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:38:54,768 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:40:02,518 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:40:04,868 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:40:47,084 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:41:07,522 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:41:25,369 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:41:54,255 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:42:08,740 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:42:10,014 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:46:32,438 - BankingAgent - INFO - Session-specific feedback updated: when you responding with a math use a different response format rather than giimple sentence
+2026-04-26 17:50:14,975 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:50:44,818 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:50:48,682 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:50:51,098 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:50:51,258 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 17:50:51,270 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 17:50:52,009 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:50:53,084 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:51:37,744 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:51:38,396 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:51:39,198 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:52:41,926 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:52:42,601 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:52:43,488 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:53:28,041 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:54:01,693 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:54:02,692 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:55:34,086 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:55:34,757 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 17:55:35,608 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:56:19,098 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:56:54,656 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:57:32,819 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:58:14,046 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 17:59:11,316 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:00:03,427 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:00:20,226 - BankingAgent - INFO - Session-specific feedback updated: nothing
+2026-04-26 18:08:24 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:08:53 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:08:57 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:08:59 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:08:59 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 18:08:59 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 18:08:59 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:09:01 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:13:35 - BankingAgent - INFO - Session-specific feedback updated: thanks
+2026-04-26 18:14:25 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:14:54 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:14:57 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:15:00 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:15:00 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 18:15:00 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 18:15:01 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:15:01 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:15:58 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:16:37 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:16:37 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:16:39 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:33:57 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:34:44 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:36:53 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:37:51 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:38:42 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:39:11 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:39:16 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:39:19 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:39:19 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2026-04-26 18:39:19 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2026-04-26 18:39:20 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-26 18:39:20 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:40:31 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:41:06 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:42:29 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:44:18 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:44:56 - httpx - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 18:59:08 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-26 18:59:09 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-26 19:05:44 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-26 19:05:44 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-26 19:08:00 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-26 19:08:00 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-27 03:12:24 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-27 21:57:00 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-27 21:58:55 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-27 22:11:19 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-27 22:12:06 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-27 22:20:48 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-27 22:36:32 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 08:09:56 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 09:03:05 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 09:16:08 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 09:21:53 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 18:48:24 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 18:50:18 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 18:51:51 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 18:55:11 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 19:30:15 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 19:32:14 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:11:08 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:11:09 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:11:09 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 20:11:11 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 75, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 48, in scrub_pii
+    scrubbed = re.sub(pattern, f"[{label}_REDACTED]", scrubbed)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:11:11 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:11:11 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 20:11:15 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 75, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 48, in scrub_pii
+    scrubbed = re.sub(pattern, f"[{label}_REDACTED]", scrubbed)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:11:15 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:11:15 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:20:05 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:20:06 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:20:06 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 20:20:07 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:20:07 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:20:07 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 20:20:09 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:20:09 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:20:09 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:10 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:10 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:10 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:10 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:10 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:10 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:10 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:10 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:10 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:22:10 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 20:22:12 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:22:12 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:22:12 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 20:22:14 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:22:14 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:22:14 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:11 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:12 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:12 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:12 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:12 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:12 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:12 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:12 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:12 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:25:12 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 20:25:14 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:25:14 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:25:14 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 20:25:17 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:25:17 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:25:17 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:27:26 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:27:27 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:27:27 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:27:27 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:27:27 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:27:27 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:27:27 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:27:27 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:27:27 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 20:27:29 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:27:29 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:27:29 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 20:27:32 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:27:32 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:27:32 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:29:12 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:29:14 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:29:14 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:29:15 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:29:15 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:29:15 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:29:15 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:29:15 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:29:15 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 20:29:16 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:29:16 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:29:16 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 20:29:18 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:29:18 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:29:18 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:30:55 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:30:57 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:30:57 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:30:57 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:30:57 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:30:57 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:30:58 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:30:58 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:30:58 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 20:30:59 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:30:59 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:30:59 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 20:31:01 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:31:01 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:31:01 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:32:27 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:32:27 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:32:27 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 20:32:29 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:32:29 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:32:29 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 20:32:31 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:32:31 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:32:31 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:33:46 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:33:47 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:33:47 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 20:33:47 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:33:47 - BankingAgent - INFO - Interaction Start [Session: pytest_session_001]
+2026-04-28 20:33:47 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 20:33:49 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:33:49 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:33:49 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:35:20 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:36:19 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:36:19 - BankingAgent - INFO - User Input: I want to open a savings bank account. give me suitable account according to my needs 
+2026-04-28 20:36:21 - BankingAgent - ERROR - Execution Error: expected string or bytes-like object, got 'dict'
+Traceback (most recent call last):
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 78, in run
+    final_output = self.scrub_pii(raw_response)
+  File "D:\practice-session\capstone_project_banking_support\banking-support-advisor-agent-capstone-project\agents\base_agent.py", line 51, in scrub_pii
+    text = re.sub(pattern, replacement, text)
+  File "C:\Users\Subramani\anaconda3\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
+2026-04-28 20:41:00 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 20:41:58 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:41:58 - BankingAgent - INFO - User Input: I want to open a savings bank account. give me suitable account according to my needs
+2026-04-28 20:42:00 - BankingAgent - INFO - Agent Output: Please provide your phone number, and I'll arrange for a representative to assist you with opening a savings bank account.
+2026-04-28 20:42:00 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 20:42:11 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:42:11 - BankingAgent - INFO - User Input: 8765438251
+2026-04-28 20:42:14 - BankingAgent - INFO - Agent Output: A representative will contact you soon to assist with your Savings Account needs.
+2026-04-28 20:42:14 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 20:43:25 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:43:25 - BankingAgent - INFO - User Input: can you let me know a suitable savings account for me
+2026-04-28 20:43:27 - BankingAgent - INFO - Agent Output: A representative will contact you soon to assist with your Savings Account needs.
+2026-04-28 20:43:27 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 20:43:55 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:43:55 - BankingAgent - INFO - User Input: ok let me know the various savings account in your bank
+2026-04-28 20:45:07 - BankingAgent - INFO - Agent Output: ABC Bank offers various savings account options:
+
+1. **Basic Savings Account**: Ideal for individuals with limited income. Allows deposits anytime, with restrictions on withdrawals. Interest rates vary.
+
+2. **Recurring Deposit Account**: Suitable for those who prefer saving small amounts monthly. Interest rates are similar to Fixed Deposits.
+
+For personalized assistance, a representative will contact you soon.
+2026-04-28 20:45:07 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 20:45:31 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:45:31 - BankingAgent - INFO - User Input: I want to know about the interest rates on these accounts
+2026-04-28 20:45:35 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 20:46:22 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:46:22 - BankingAgent - INFO - User Input: I want to calculate a FD return 
+2026-04-28 20:46:26 - BankingAgent - INFO - Agent Output: To calculate the Fixed Deposit (FD) return, please provide:
+
+1. Principal amount
+2. Interest rate
+3. Time period in years
+4. Whether it's compounded or not
+2026-04-28 20:46:26 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 20:48:21 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:48:21 - BankingAgent - INFO - User Input: i can invest around 5 lakhs for 10 years.. calculate with your banks FD product
+2026-04-28 20:48:26 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 20:50:35 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:50:35 - BankingAgent - INFO - User Input: what happens if i want to close it by 5 years
+2026-04-28 20:50:37 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 20:50:53 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:50:53 - BankingAgent - INFO - User Input: let me know if there is any penality for the same 
+2026-04-28 20:50:56 - BankingAgent - INFO - Agent Output: For premature closure of a Fixed Deposit (FD) at ABC Bank, a penalty may apply. The specific penalty details can vary, so it's best to confirm with a bank representative.
+2026-04-28 20:50:56 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 20:51:21 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 20:51:21 - BankingAgent - INFO - User Input: if i am going to ask everything to bank representative.. what is your job
+2026-04-28 20:51:24 - BankingAgent - INFO - Agent Output: I have already scheduled a callback for you. A representative will provide detailed assistance.
+2026-04-28 20:51:24 - BankingAgent - INFO - Interaction End [Session: gui_session]

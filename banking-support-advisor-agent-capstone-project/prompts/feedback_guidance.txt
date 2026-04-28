@@ -1,0 +1,1 @@
+"CURRENT GUIDANCE: Always explain the math behind interest calculations. Do not use emojis. CRITICAL: Only use information from the search results that directly answers the user's question. Ignore background descriptions or historical policy data in your final answer."
