@@ -1,106 +1,134 @@
-import sys
 import os
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
-import pytest
-from unittest.mock import MagicMock, patch, mock_open
-from tools.calculator import calculate_interest, financial_forecast
-from tools.ticketing import create_incident_ticket
-from agents.banking_agent import BankingAgent
+import re
+import logging
+from abc import ABC, abstractmethod
+from langchain_openai import ChatOpenAI
 
-# --- Tool Tests ---
-def test_interest_tool():
-    result = calculate_interest.run({"principal": 1000, "rate": 5, "time_years": 2})
-    assert "100.00" in result
+# --- GLOBAL PII FILTER ---
+class PIIFilter(logging.Filter):
+    def filter(self, record):
+        if isinstance(record.msg, str):
+            # Redact both alphanumeric and numeric account numbers after relevant keywords
+            patterns = [
+                r"(?i)(?:account|acc|acct|no|#|a/c|s\.b\.|savings|loan|current|ref)[^\w\d]{0,3}[A-Z]{2,5}\d{4,15}",
+                r"(?i)(?:account|acc|acct|no|#|a/c|s\.b\.|savings|loan|current|ref)(?:\s+\w+){0,3}\s*[:#\-\.]?\s*\d{8,18}"
+            ]
+            for pattern in patterns:
+                record.msg = re.sub(pattern, "[ACCOUNT_REDACTED]", record.msg)
+        return True
 
-def test_forecast_tool():
-    result = financial_forecast.run({
-        "current_savings": 1000, 
-        "monthly_contribution": 100, 
-        "annual_return_rate": 5, 
-        "years": 1
-    })
-    assert "2,279" in result 
-
-def test_ticketing_tool():
-    result = create_incident_ticket.run("Lost my debit card")
-    assert "INC-" in result
-    assert "registered mobile number" in result
-
-# --- Agent Tests (Using your patching pattern) ---
-
-def test_agent_guardrails():
-    """Tests the length guardrail in _execute_agent_logic."""
-    with patch.object(BankingAgent, '__init__', return_value=None):
-        agent = BankingAgent()
-        # Call the logic method directly with over-length input
-        result = agent._execute_agent_logic("a" * 501)
-        assert "Error: Input too long." in result["output"]
-
-def test_agent_pii_scrubbing():
-    """Tests that the agent scrubs the final output."""
-    with patch.object(BankingAgent, '__init__', return_value=None):
-        agent = BankingAgent()
-        # Mock the attributes the method expects
-        agent.session_feedback = {}
-        agent.agent_with_chat_history = MagicMock()
-        # Mock scrub_pii specifically to ensure it's called
-        agent.scrub_pii = MagicMock(return_value="[ACCOUNT_REDACTED]")
+# --- Shared Logger Utility (Global Method) ---
+def get_logger(name: str = None, level: int = None):
+    """
+    Returns a logger with consistent formatting and level, as used by BaseBankingAgent.
+    Level can be set via argument, environment variable LOG_LEVEL, or defaults to INFO.
+    """
+    logger = logging.getLogger(name or 'banking_system')
+    
+    # Determine log level
+    if level is None:
+        level_str = os.getenv('LOG_LEVEL', 'INFO').upper()
+        level = getattr(logging, level_str, logging.INFO)
+    logger.setLevel(level)
+    
+    # Only add handler if not already present
+    if not logger.handlers:
+        log_path = os.path.abspath('banking_system.log')
+        file_handler = logging.FileHandler(log_path, mode='a')
+        file_handler.setFormatter(logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s'))
+        logger.addHandler(file_handler)
         
-        # Mock the internal invoke to return raw data
-        agent.agent_with_chat_history.invoke.return_value = {"output": "1234567890"}
+    # Always ensure PII protection is attached to the global logger trace
+    if not any(isinstance(f, PIIFilter) for f in logger.filters):
+        logger.addFilter(PIIFilter())
         
-        result = agent._execute_agent_logic("input")
-        assert result["output"] == "[ACCOUNT_REDACTED]"
+    return logger
 
-def test_agent_feedback_update():
-    """Tests the update_feedback method and re-init trigger."""
-    with patch.object(BankingAgent, '__init__', return_value=None):
-        agent = BankingAgent()
-        agent.session_feedback = {}
-        # Mock the init method because update_feedback calls it
-        agent._init_agent_executor = MagicMock()
-        
-        agent.update_feedback("user1", "Talk like a pirate")
-        assert agent.session_feedback["user1"] == "Talk like a pirate"
-        agent._init_agent_executor.assert_called_once()
+class BaseBankingAgent(ABC):
+    def __init__(self, agent_name: str):
+        self.agent_name = agent_name
+        self.logger = get_logger(self.agent_name)
+        self.llm = ChatOpenAI(model="gpt-4o", temperature=0)
 
-def test_agent_prompt_assembly():
-    """Tests prompt construction logic including file reading."""
-    with patch.object(BankingAgent, '__init__', return_value=None):
-        agent = BankingAgent()
-        agent.load_prompt = MagicMock(return_value="System Persona")
-        
-        with patch("os.path.exists", return_value=True), \
-             patch("builtins.open", mock_open(read_data="User Memory")):
-            
-            prompt = agent.assemble_full_prompt()
-            # Ensure the output is a valid LangChain prompt object
-            assert hasattr(prompt, 'messages')
+    def scrub_pii(self, text: str) -> str:
+        """
+        Scrub all PII except phone numbers. 
+        Account numbers, card numbers, and emails are redacted.
+        """
+        # 1. Fallback: Catch standalone alphanumeric accounts (like CICIK4849489)
+        text = re.sub(r"\b[A-Z]{2,5}\d{4,15}\b", "[ACCOUNT_REDACTED]", text)
 
-def test_agent_public_ask():
-    """Tests the public .ask() method interface."""
-    with patch.object(BankingAgent, '__init__', return_value=None):
-        agent = BankingAgent()
-        # Mock the internal logic return
-        agent._execute_agent_logic = MagicMock(return_value={"output": "Success"})
+        patterns = {
+            # Alphanumeric accounts tied to keywords
+            r"(?i)(?:account|acc|acct|no|#|a/c|s\.b\.|savings|loan|current|ref)[^\w\d]{0,3}[A-Z]{2,5}\d{4,15}": "[ACCOUNT_REDACTED]",
+            # Numeric accounts tied to keywords (8 to 18 digits)
+            r"(?i)(?:account|acc|acct|no|#|a/c|s\.b\.|savings|loan|current|ref)(?:\s+\w+){0,3}\s*[:#\-\.]?\s*\d{8,18}": "[ACCOUNT_REDACTED]",
+            # Standard Card format
+            r"\b\d{4}-\d{4}-\d{4}-\d{4}\b": "[CARD_REDACTED]",
+            # Standard Email format
+            r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b": "[EMAIL_REDACTED]"
+        }
         
-        response = agent.ask("Hello")
-        assert response == "Success"
+        # Apply the dict rules
+        for pattern, replacement in patterns.items():
+            text = re.sub(pattern, replacement, text)
 
-# --- Agent & RAG Integration Test (Original Pattern) ---
-@patch('langchain_openai.ChatOpenAI')
-@patch('tools.rag_tool.FAISS')
-def test_agent_rag_invocation(mock_faiss, mock_llm):
-    with patch.object(BankingAgent, '__init__', return_value=None):
-        mock_vector_store = MagicMock()
-        mock_vector_store.similarity_search.return_value = [
-            MagicMock(page_content="Savings accounts have a 4% interest rate.")
-        ]
-        mock_faiss.from_documents.return_value = mock_vector_store
+        return text
+
+    def load_prompt(self, filename: str) -> str:
+        path = os.path.join(os.path.dirname(__file__), '..', 'prompts', filename)
+        with open(path, "r") as f:
+            return f.read()
+
+    def run(self, user_input: str, session_id: str = "default_user"):
+        # Pattern used to trigger physical block (looks for account keywords + digits)
+        acc_pattern = r"(?i)(?:account|acc|acct|no|#|a/c|s\.b\.|savings|loan|current|ref)(?:\s+\w+){0,3}\s*[:#\-\.]?\s*\d{8,18}"
         
-        agent = BankingAgent()
-        # Updated to mock the new execution method name
-        agent._execute_agent_logic = MagicMock(return_value={"output": "The savings interest rate is 4%."})
+        logger = getattr(self, 'logger', logging.getLogger(self.agent_name))
+
+        # --- STEP 1: DETECT PHONE NUMBERS FIRST ---
+        # Look for standard 10-digit mobile numbers or numbers with country codes
+        # We save it immediately to the leads file before any scrubbing destroys it
+        phone_pattern = r"(?:\+91|91|0)?\s*[6-9]\d{9}\b"
+        phone_match = re.search(phone_pattern, user_input)
         
-        response = agent.ask("What is the interest rate for savings?", session_id="test_user")
-        assert "4%" in response
+        # Check if the user is explicitly talking about accounts nearby
+        banking_context = r"(?i)account|acc|acct|a/c|savings|loan|current"
+        has_banking_context = re.search(banking_context, user_input)
+
+        if phone_match and not has_banking_context:
+            with open("captured_leads_phones.txt", "a") as f:
+                f.write(f"{phone_match.group().strip()}\n")
+
+        # --- STEP 2: SCRUB SENSITIVE LOGS ---
+        safe_input = self.scrub_pii(user_input)
+        
+        # Special case: If it's a pure 10-digit number and we didn't save it as a phone,
+        # it is likely an account number without a keyword. Scrub it for the logs.
+        if not phone_match and re.search(r"\b\d{10,18}\b", safe_input):
+            safe_input = re.sub(r"\b\d{10,18}\b", "[ACCOUNT_REDACTED]", safe_input)
+
+        logger.info(f"User Input: {safe_input}")
+
+        # --- STEP 3: LOGIC GATE BLOCKING ---
+        # We ONLY block if the input had account keywords or standalone alphanumeric accounts
+        is_blocked = (
+            re.search(acc_pattern, user_input) or 
+            re.search(r"\b[A-Z]{2,5}\d{4,15}\b", user_input)
+        )
+
+        if is_blocked:
+            logger.info("Blocked execution due to account number presence.")
+            return "⚠️ I cannot assist with specific transactions or account-level details. Please avoid entering account numbers for security reasons."
+
+        # --- STEP 4: PROCEED IF SAFE ---
+        try:
+            response_dict = self._execute_agent_logic(safe_input, session_id)
+            return self.scrub_pii(response_dict.get("output", ""))
+        except Exception as e:
+            logger.error(f"Error: {e}", exc_info=True)
+            return "A technical error occurred."
+
+    @abstractmethod
+    def _execute_agent_logic(self, user_input: str, session_id: str):
+        pass

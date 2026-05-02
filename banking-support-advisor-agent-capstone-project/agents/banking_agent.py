@@ -1,5 +1,6 @@
 import os
-from agents.base_agent import BaseBankingAgent
+import re
+from agents.base_agent import BaseBankingAgent, get_logger, session_context
 from tools.ticketing import create_incident_ticket
 from tools.calculator import calculate_interest
 from tools.rag_tool import search_banking_docs 
@@ -13,8 +14,12 @@ from langchain_core.runnables import ConfigurableFieldSpec
 
 class BankingAgent(BaseBankingAgent):
     def __init__(self):
-        # Initialize base class (assumes BaseBankingAgent handles LLM setup)
+        # Initialize base class (BaseBankingAgent handles LLM and Logging setup)
         super().__init__(agent_name="BankingAgent")
+        
+        # FIX: Initialize this attribute so assemble_full_prompt doesn't crash on startup
+        self.active_session_now = "default_user" 
+        
         self.tools = [
             create_incident_ticket, 
             calculate_interest, 
@@ -25,23 +30,50 @@ class BankingAgent(BaseBankingAgent):
         self.session_feedback = {} 
         self._init_agent_executor()
 
+
     def assemble_full_prompt(self):
-        """Builds the dynamic system prompt with memory and safety rules."""
+        """Builds the dynamic system prompt with memory and safety rules.
+        "- When calling 'schedule_customer_callback', ALWAYS pass the current session's feedback ID to the 'session_id' parameter."""
+        # Restored load_prompt call (inherited from BaseBankingAgent)
         system_persona = self.load_prompt("system_persona.txt")
         
         user_memory = ""
-        if os.path.exists("user_feedback_memory.txt"):
-            with open("user_feedback_memory.txt", "r") as f:
-                user_memory = f.read()
+       
+        # This handles the CSV quoting and ensures commas don't break the persona logic
+        csv_path = "user_feedback_memory.csv"
+        if os.path.exists(csv_path):
+            try:
+                import pandas as pd
+                # Read the CSV safely, skipping any malformed lines
+                df_fb = pd.read_csv(
+                    csv_path, 
+                    names=['Timestamp', 'SessionID', 'Feedback'], 
+                    header=0, 
+                    on_bad_lines='skip', 
+                    engine='python'
+                )
+                if not df_fb.empty and 'Feedback' in df_fb.columns:
+                    user_specific_df = df_fb[df_fb['SessionID'] == self.active_session_now]
+                    if not user_specific_df.empty:
+                        # Retrieve the last 5 feedback entries for this specific user
+                        past_feedbacks = user_specific_df['Feedback'].tail(5).astype(str).tolist()
+                        user_memory = "\n".join([f"- {fb}" for fb in past_feedbacks])
+            except Exception as e:
+                # Fallback to empty memory if the file is being written to or is unreadable
+                self.logger.error(f"Error loading feedback memory for prompt: {e}")
+
+        # Retrieve current feedback for the session if available
+        session_fb_adjustment = self.session_feedback.get(self.active_session_now, "None provided yet.")
 
         full_system_message = (
             f"{system_persona}\n\n"
             "CRITICAL: Be extremely concise.\n"
             f"USER STYLE PREFERENCES:\n{user_memory}\n"
-            "CURRENT SESSION ADJUSTMENTS:\n{session_feedback}\n\n"
+            f"CURRENT SESSION ADJUSTMENTS:\n{session_fb_adjustment}\n\n"  
             "⚠️ MANDATORY SAFETY RULES:\n"
-            "- If the user provides a phone number, IMMEDIATELY call 'schedule_customer_callback'.\n"
-            "- Do not validate the number yourself; let the tool handle it."
+            "- Only call the 'schedule_customer_callback' tool if the user HAS EXPLICITLY PROVIDED a 10-digit phone number in the conversation.\n"
+            "- Do not validate the digits yourself, but ensure a number is present before triggering the tool.\n"
+            "- If the user asks for a callback or an account opening but did not provide their number, DO NOT trigger the tool. Instead, reply politely and ask them: 'Sure, what is the best mobile number to reach you on?'"
         )
         
         return ChatPromptTemplate.from_messages([
@@ -51,19 +83,20 @@ class BankingAgent(BaseBankingAgent):
             MessagesPlaceholder(variable_name="agent_scratchpad"),
         ])
 
+
     def _init_agent_executor(self):
         """Initializes the AgentExecutor wrapped with message history."""
         dynamic_prompt = self.assemble_full_prompt()
         agent = create_openai_tools_agent(self.llm, self.tools, dynamic_prompt)
         
+        # The executor needs to handle the propagation of the config
         executor = AgentExecutor(
             agent=agent, 
             tools=self.tools, 
-            verbose=True,
-            handle_parsing_errors=True # Added to handle LLM tool-calling format errors
+            verbose=True, 
+            handle_parsing_errors=True
         )
 
-        # Configurable history factory
         self.agent_with_chat_history = RunnableWithMessageHistory(
             executor,
             self._get_session_history,
@@ -71,15 +104,16 @@ class BankingAgent(BaseBankingAgent):
             history_messages_key="chat_history",
             history_factory_config=[
                 ConfigurableFieldSpec(
-                    id="session_id",
+                    id="active_session_id", # This ID must be unique
                     annotation=str,
                     name="Session ID",
-                    description="Unique identifier for the session.",
-                    default="default_user",
                     is_shared=True,
                 ),
             ],
         )
+
+
+
 
     def _get_session_history(self, session_id: str):
         """Retrieves or creates chat history for a given session."""
@@ -88,33 +122,50 @@ class BankingAgent(BaseBankingAgent):
         return self.session_history[session_id]
 
     def _execute_agent_logic(self, user_input: str, session_id: str = "default_user"):
-        """
-        Internal execution logic: handles guardrails, execution, and post-processing.
-        Replaces the old .run() method.
-        """
-        # 1. GUARDRAIL: Length check
-        if len(user_input) > 500:
-            return {"output": "Error: Input too long."}
-
-        current_feedback = self.session_feedback.get(session_id, "Standard approach.")
-
-        # 2. EXECUTION: Use RAW user_input so tools can see phone numbers/IDs
-        response = self.agent_with_chat_history.invoke(
-            {"input": user_input, "session_feedback": current_feedback},
-            config={"configurable": {"session_id": session_id}}
-        )
+        """Executes agent logic and ensures PII scrubbing."""
+        self.active_session_now = session_id 
+        token = session_context.set(session_id)
         
-        # 3. POST-PROCESSING: Scrub the output to prevent PII leaks in final response
-        response['output'] = self.scrub_pii(response['output'])
-        
-        return response
+        try:
+            current_feedback = self.session_feedback.get(session_id, "")
+            
+            # MANDATORY FIX: Pass the config dictionary as the SECOND positional argument.
+            # The key 'active_session_id' must match the FieldSpec ID exactly.
+            response = self.agent_with_chat_history.invoke(
+                {
+                    "input": user_input, 
+                    "session_feedback": current_feedback
+                },
+                {
+                    "configurable": {"active_session_id": session_id}
+                }
+            )
+            
+            if isinstance(response, dict) and 'output' in response:
+                response['output'] = self.scrub_pii(response.get('output', ""))
+                
+            return response
+
+        finally:
+            session_context.reset(token)
+
+
 
     def ask(self, query: str, session_id: str = "default_user") -> str:
-        """Public API method to get a string response."""
-        result = self._execute_agent_logic(query, session_id)
-        return result.get('output', "I'm sorry, I encountered an error processing that.")
+        """
+        Public API method. 
+        Calls self.run() from the Base class to ensure PII guardrails 
+        and the 'No Transaction' warning trigger.
+        """
+        return self.run(query, session_id)
 
     def update_feedback(self, session_id: str, feedback_text: str):
-        """Updates session feedback and re-initializes the executor to refresh the prompt."""
+        """Updates the agent's memory and refreshes the executor."""
+        # Update the local session memory dictionary
         self.session_feedback[session_id] = feedback_text
+        
+        # FIX: Re-initialize the agent to inject new feedback into the system prompt
         self._init_agent_executor()
+        
+        # Verify the file is read during the next assemble_full_prompt call
+        self.logger.info(f"Feedback updated for session {session_id}: {feedback_text}")

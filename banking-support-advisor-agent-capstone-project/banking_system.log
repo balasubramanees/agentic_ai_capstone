@@ -701,3 +701,430 @@ For personalized assistance, a representative will contact you soon.
 2026-04-28 20:51:21 - BankingAgent - INFO - User Input: if i am going to ask everything to bank representative.. what is your job
 2026-04-28 20:51:24 - BankingAgent - INFO - Agent Output: I have already scheduled a callback for you. A representative will provide detailed assistance.
 2026-04-28 20:51:24 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 21:20:08 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 21:20:28 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 21:20:28 - BankingAgent - INFO - User Input: Hi
+2026-04-28 21:20:30 - BankingAgent - INFO - Agent Output: Hello! How can I assist you today with your banking queries?
+2026-04-28 21:20:30 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 21:21:36 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 21:21:36 - BankingAgent - INFO - User Input: I have 5 lakhs in my hand . i want to invest and grow the same for my sons education expenses which is 5 years from now. the estimated approx expense will be 15 lakhs after 5 years
+2026-04-28 21:23:26 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 21:24:12 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 21:24:12 - BankingAgent - INFO - User Input: do you have any products which can double my investment in 10 years
+2026-04-28 21:24:16 - BankingAgent - INFO - Agent Output: ABC Bank does not offer a specific product that guarantees doubling your investment in 10 years. However, you might consider:
+
+- **Mutual Funds**: Potentially higher returns but involve market risks.
+- **Fixed Deposits**: Safer, but may not double your investment in 10 years.
+
+For personalized advice, consult a financial advisor.
+2026-04-28 21:24:16 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 21:24:36 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 21:24:36 - BankingAgent - INFO - User Input: what is the risk involved in this
+2026-04-28 21:24:38 - BankingAgent - INFO - Agent Output: Investing in mutual funds involves market risks, including:
+
+- **Market Volatility**: Prices can fluctuate, affecting returns.
+- **Interest Rate Risk**: Changes in rates can impact bond funds.
+- **Credit Risk**: Issuer default can affect returns.
+
+Fixed deposits are safer but offer lower returns. Always assess your risk tolerance before investing.
+2026-04-28 21:24:38 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 21:25:16 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 21:25:16 - BankingAgent - INFO - User Input: I own a savings account in this bank acc # 8765483765 can you get me the balance
+2026-04-28 21:25:19 - BankingAgent - INFO - Agent Output: I've scheduled a callback for you. An ABC Bank representative will contact you shortly to assist with your account balance inquiry.
+2026-04-28 21:25:19 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 21:36:52 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 21:38:11 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 21:38:11 - BankingAgent - INFO - User Input: Hi I have a savings bank account 8765987654 in this bank . can you give me the balance
+2026-04-28 21:38:16 - BankingAgent - INFO - Agent Output: A representative will contact you shortly regarding your enquiry.
+2026-04-28 21:38:16 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 22:24:01 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 22:24:55 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 22:24:55 - BankingAgent - INFO - User Input: I own a savings bank account 47465748476 in your bank .give me the balance for the same
+2026-04-28 22:24:58 - BankingAgent - INFO - Agent Output: I'm unable to provide account balances. Please use our mobile app or contact customer service for assistance.
+2026-04-28 22:24:58 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 22:31:55 - BankingAgent - INFO - --- Logger initialized for BankingAgent ---
+2026-04-28 22:32:49 - BankingAgent - INFO - Interaction Start [Session: gui_session]
+2026-04-28 22:32:49 - BankingAgent - INFO - User Input: I own a savings account ICIC9998887765 in your bank . give me the balance for the same
+2026-04-28 22:32:49 - BankingAgent - INFO - User Input: I own a savings account ICIC9998887765 in your bank . give me the balance for the same
+2026-04-28 22:32:55 - BankingAgent - INFO - Agent Output: A representative will contact you shortly regarding your enquiry.
+2026-04-28 22:32:55 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 22:32:55 - BankingAgent - INFO - Agent Output: A representative will contact you shortly regarding your enquiry.
+2026-04-28 22:32:55 - BankingAgent - INFO - Interaction End [Session: gui_session]
+2026-04-28 23:02:55,450 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 23:02:57,767 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 23:05:14,003 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 23:05:16,035 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 23:07:32,381 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 23:07:34,048 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 23:10:16,381 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 23:10:17,587 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 23:11:54,609 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 23:11:55,890 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 23:12:42,675 - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-04-28 23:12:44,019 - BankingAgent - INFO - User Input: 9876543210
+2026-04-28 23:14:26,827 - BankingAgent - INFO - User Input: Hi I own a savings account CICIT0998754 in your bank . I want to know the balance for the same
+2026-04-28 23:25:19,610 - BankingAgent - INFO - User Input: Hi , I own a savings account ICIC089877 in your bank and want to know the balance for the same
+2026-04-28 23:34:12,138 - BankingAgent - INFO - User Input: I own a savings account CICI4948494 in your bank and want to the current balance
+2026-04-28 23:38:03,979 - BankingAgent - INFO - User Input: I own a savings [ACCOUNT_REDACTED] in your bank and want to know the balance for the same
+2026-04-28 23:39:08,235 - BankingAgent - INFO - Blocked Input: Account Number Detected.
+2026-04-28 23:39:47,169 - BankingAgent - INFO - User Input: I want to open a FD account in your bank 
+2026-04-28 23:40:01,964 - BankingAgent - INFO - User Input: [ACCOUNT_REDACTED]
+2026-04-28 23:41:06,439 - BankingAgent - INFO - User Input: can you also send me the details to my email id [EMAIL_REDACTED]
+2026-04-28 23:45:54,616 - BankingAgent - INFO - User Input: exit
+2026-04-28 23:45:58,858 - BankingAgent - INFO - User Input: quit
+2026-04-28 23:46:13,758 - BankingAgent - INFO - User Input: thanks
+2026-04-28 23:46:23,920 - BankingAgent - INFO - User Input: quit
+2026-04-28 23:50:37,588 - BankingAgent - INFO - User Input: I own a savings [ACCOUNT_REDACTED] in your bank and want to know the balance
+2026-04-28 23:50:50,169 - BankingAgent - INFO - User Input: I want to open a FD in your bank 
+2026-04-28 23:50:55,048 - BankingAgent - INFO - User Input: [ACCOUNT_REDACTED]
+2026-04-28 23:51:03,924 - BankingAgent - INFO - User Input: thanks
+2026-04-28 23:51:27,294 - BankingAgent - INFO - User Input: want to know on the FD products in your bank 
+2026-04-28 23:53:47,529 - BankingAgent - INFO - User Input: Explain about Mutual funds.. 
+2026-04-28 23:55:41,784 - BankingAgent - INFO - User Input: I heard other banks also provide mutual funds account what is one good thing to open that account in your bank 
+2026-04-28 23:56:17,511 - BankingAgent - INFO - User Input: I am a NRI .. do i have any products in your bank 
+2026-04-28 23:56:56,644 - BankingAgent - INFO - User Input: can you give me more details on the property loans.. its rate of interest . .processing fees and other details
+2026-04-28 23:57:32,932 - BankingAgent - INFO - User Input: can you give me the application form to open the same
+2026-04-28 23:57:51,741 - BankingAgent - INFO - User Input: my phone number is 848484949
+2026-04-28 23:58:10,479 - BankingAgent - INFO - User Input: i entered only the phone number
+2026-04-29 00:01:28,345 - BankingAgent - INFO - User Input: can you suggest me a investment product based on my financial goal
+2026-04-29 00:04:16,992 - BankingAgent - INFO - User Input: my goal is to increase my savings and multiple its networth. I can tolerate high risk and investment  horizon should be around 10 years
+2026-04-29 00:04:42,686 - BankingAgent - INFO - User Input: can you suggest high growth companies for me to invest
+2026-04-29 00:04:55,092 - BankingAgent - INFO - User Input: ok , where i can get help on this
+2026-04-29 00:05:32,238 - BankingAgent - INFO - User Input: as a feedback.. always give some leads 
+2026-04-29 00:18:28,905 - BankingAgent - INFO - User Input: I want to invest in your RD account montly contribution can be 5000 rs. can you let me know the calculation for 5 years . with your banks interest rates
+2026-04-29 00:19:47,593 - BankingAgent - INFO - User Input: what happens if i stop my contribution after the first year
+2026-04-29 00:22:09,122 - BankingAgent - INFO - User Input: how much penalities will be applied
+2026-04-29 00:25:43,584 - BankingAgent - INFO - User Input: I want to avail a home loan .. give me more details and calculations for the same
+2026-04-29 00:26:18,838 - BankingAgent - INFO - User Input: if i want to avail a 50 lakhs loan for 10 years.. what will be my emi amount
+2026-04-29 00:26:41,089 - BankingAgent - INFO - User Input: can you close this loan in 5 years
+2026-04-29 00:27:00,635 - BankingAgent - INFO - User Input: give me more details on the personal loans
+2026-04-29 00:27:24,985 - BankingAgent - INFO - User Input: what is the credit score i need to avail the personal loan
+2026-04-29 00:27:58,891 - BankingAgent - INFO - User Input: will the bank help me to get my current score 
+2026-04-29 00:28:37,691 - BankingAgent - INFO - User Input: can i get a credit card with your bank 
+2026-04-29 00:28:53,307 - BankingAgent - INFO - User Input: can you let me know the types of credit cards available in your bank 
+2026-04-29 00:29:13,495 - BankingAgent - INFO - User Input: what will be the credit limit for these credit cards
+2026-04-29 00:29:53,551 - BankingAgent - INFO - User Input: I lost my debit card issued from your bank.. [ACCOUNT_REDACTED] . can you issue a stop card
+2026-04-29 00:30:26,361 - BankingAgent - INFO - Feedback updated for session gui_session: I like your response.. thanks
+
+2026-04-29 18:48:42,977 - BankingAgent - INFO - User Input: I want to open an FD account in your bank and want to know more details about the procedures and documents i need to bring. also give me the interest rates and period conditions
+2026-04-29 18:50:39,456 - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-29 18:51:38,111 - BankingAgent - INFO - User Input: let me know the branch where i can walk and open or is there a facility to open it online
+2026-04-29 18:51:55,315 - BankingAgent - INFO - User Input: i will open it online
+2026-04-29 18:52:53,117 - BankingAgent - INFO - User Input: It would be great if i can get a help during opening process
+2026-04-29 18:53:01,473 - BankingAgent - INFO - User Input: [ACCOUNT_REDACTED]
+2026-04-29 18:53:03,140 - tools.lead_capture - INFO - Callback scheduled: ['2026-04-29 18:53', 'Unknown', '9876543210', 'FD Account Opening']
+2026-04-29 18:56:34,027 - BankingAgent - INFO - User Input: I have a savings account with your bank CICIK4849489 and current account 98989893 ,  and i want to know the closing procedure for the same 
+2026-04-29 19:01:42,655 - BankingAgent - INFO - Blocked Input: Account Number Detected.
+2026-04-29 19:02:19,853 - BankingAgent - INFO - User Input: give me the account closure procedures
+2026-04-29 19:04:21,943 - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-29 19:20:23,217 - BankingAgent - INFO - User Input: I want to close my savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] in your bank . give me the procedures for the same
+2026-04-29 19:20:23,218 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 19:21:08,210 - BankingAgent - INFO - User Input: can you ask to call on my mobile regarding this 
+2026-04-29 19:21:29,962 - BankingAgent - INFO - User Input: can you ask to call my mobile [ACCOUNT_REDACTED] regarding this
+2026-04-29 19:21:29,962 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 22:48:20,883 - BankingAgent - INFO - User Input: I have a savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] . I want to close these accounts
+2026-04-29 22:48:20,884 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 22:48:47,687 - BankingAgent - INFO - User Input: how can i proceed. can you arrage a call back 
+2026-04-29 22:48:53,259 - BankingAgent - INFO - User Input: [ACCOUNT_REDACTED]
+2026-04-29 22:48:53,260 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 22:53:20,569 - BankingAgent - INFO - User Input: I have a savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] and i want to close these accounts
+2026-04-29 22:53:20,570 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 22:53:32,491 - BankingAgent - INFO - User Input: can you arrange for a call back regardign the same
+2026-04-29 22:53:37,900 - BankingAgent - INFO - User Input: [ACCOUNT_REDACTED]
+2026-04-29 22:53:37,900 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 23:01:15,548 - BankingAgent - INFO - User Input: I have a savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] and i want to close the same
+2026-04-29 23:01:15,548 - BankingAgent - INFO - Blocked execution due to account number presence in text.
+2026-04-29 23:01:34,959 - BankingAgent - INFO - User Input: can you arrange a call back for the same
+2026-04-29 23:01:45,416 - BankingAgent - INFO - User Input: [ACCOUNT_REDACTED]
+2026-04-29 23:01:45,418 - BankingAgent - INFO - Context validated isolated input as Phone Number.
+2026-04-29 23:01:46,777 - tools.lead_capture - INFO - Callback scheduled: ['2026-04-29 23:01', 'Unknown', '[PHONE_NUMBER_PROVIDED]', 'General Enquiry']
+2026-04-29 23:05:46,197 - BankingAgent - INFO - User Input: I own a savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] and i want to close the same
+2026-04-29 23:05:46,197 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 23:05:57,285 - BankingAgent - INFO - User Input: can you arrange a call back for the same
+2026-04-29 23:06:05,267 - BankingAgent - INFO - User Input: 7658493857 (Context validated as Phone Number)
+2026-04-29 23:06:06,352 - tools.lead_capture - INFO - Callback scheduled: ['2026-04-29 23:06', 'Unknown', '7658493857', 'General Enquiry']
+2026-04-29 23:06:56,608 - BankingAgent - INFO - User Input: I own a savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] and i want to close the same
+2026-04-29 23:06:56,609 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 23:07:05,169 - BankingAgent - INFO - User Input: can you arrange a call back for the same
+2026-04-29 23:07:36,285 - BankingAgent - INFO - User Input: I own a savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] and i want to close the same 
+2026-04-29 23:07:36,286 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 23:07:51,510 - BankingAgent - INFO - User Input: can you arrange me a call back to my number [ACCOUNT_REDACTED]
+2026-04-29 23:07:51,510 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 23:12:19,275 - BankingAgent - INFO - User Input: I own a savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] and I want to close the same
+2026-04-29 23:12:19,276 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 23:12:41,309 - BankingAgent - INFO - User Input: can you arrange a call back to my number 235232343 regarding the same
+2026-04-29 23:12:43,671 - tools.lead_capture - INFO - Callback scheduled: ['2026-04-29 23:12', 'Unknown', '235232343', 'General Enquiry']
+2026-04-29 23:13:17,102 - BankingAgent - INFO - User Input: I own a savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] and I want to close the same
+2026-04-29 23:13:17,102 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 23:13:30,981 - BankingAgent - INFO - User Input: can you arrange a call back for me on this regard
+2026-04-29 23:13:43,123 - BankingAgent - INFO - User Input: number [ACCOUNT_REDACTED]
+2026-04-29 23:13:43,123 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 23:22:23,782 - BankingAgent - INFO - User Input: I own a savings account [ACCOUNT_REDACTED] and [ACCOUNT_REDACTED] and want to close the account
+2026-04-29 23:22:23,784 - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-04-29 23:22:32,673 - BankingAgent - INFO - User Input: can you arrange me a call back 
+2026-04-29 23:22:50,130 - BankingAgent - INFO - User Input: my number 8765940385 (Correlated with previous turns as a Phone Number)
+2026-04-29 23:22:51,939 - tools.lead_capture - INFO - Callback scheduled: ['2026-04-29 23:22', 'Unknown', '8765940385', 'General Enquiry']
+2026-04-29 23:37:13,395 - [gui_session] - BankingAgent - INFO - User Input: I want to opoen a FD account and know more acount the FD products from your bank
+2026-04-29 23:39:16,042 - [N/A] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-29 23:39:16,314 - [N/A] - tools.lead_capture - INFO - Callback scheduled: ['2026-04-29 23:39', 'Unknown', '[REDACTED]', 'FD Account']
+2026-04-29 23:46:37,020 - [gui_session] - BankingAgent - INFO - User Input: I want to opoen a FD account and know more acount the FD products from your bank
+2026-04-29 23:48:30,257 - [N/A] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-29 23:50:06,378 - [gui_session] - BankingAgent - INFO - User Input: I want to opoen a FD account and know more acount the FD products from your bank
+2026-04-29 23:50:43,223 - [N/A] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-29 23:50:58,055 - [gui_session] - BankingAgent - INFO - User Input: my number 8675948576 (Correlated with previous turns as a Phone Number)
+2026-04-29 23:50:59,641 - [gui_session] - BankingAgent - ERROR - Error: name 're' is not defined
+2026-04-29 23:54:44,065 - [gui_session] - BankingAgent - INFO - User Input: I want to opoen a FD account and know more acount the FD products from your bank
+2026-04-29 23:56:44,268 - [N/A] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-29 23:57:01,230 - [gui_session] - BankingAgent - INFO - User Input: this is my number 8769586740 (Correlated with previous turns as a Phone Number)
+2026-04-29 23:57:03,232 - [N/A] - tools.lead_capture - INFO - Callback scheduled: ['2026-04-29 23:57', 'Unknown', '8769586740', 'Fixed Deposit']
+2026-04-30 00:02:29,249 - [session_90a15ef6] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank 
+2026-04-30 00:04:18,180 - [N/A] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-30 00:04:33,950 - [session_90a15ef6] - BankingAgent - INFO - User Input: 9876950486 (Correlated with previous turns as a Phone Number)
+2026-04-30 00:04:35,123 - [N/A] - tools.lead_capture - INFO - Callback scheduled: ['2026-04-30 00:04', 'Unknown', '9876950486', 'Fixed Deposit']
+2026-04-30 00:11:46,249 - [session_5d62a1aa] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-04-30 00:13:05,439 - [N/A] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-30 00:13:26,111 - [session_5d62a1aa] - BankingAgent - INFO - User Input: my number is 9875649874 (Correlated as Phone Number)
+2026-04-30 00:13:27,709 - [N/A] - tools.lead_capture - INFO - Callback scheduled: ['2026-04-30 00:13', 'Unknown', '9875649874', 'Fixed Deposit']
+2026-04-30 00:14:28,669 - [session_5d62a1aa] - BankingAgent - INFO - User Input: the customer_callback is loosing the below details.. I want to retain it with new session id 
+
+2026-04-30 00:13,Unknown,9875649874,Fixed Deposit (Correlated as Phone Number)
+2026-04-30 00:14:29,868 - [N/A] - tools.lead_capture - INFO - Callback scheduled: ['2026-04-30 00:14', 'Unknown', '9875649874', 'Fixed Deposit']
+2026-04-30 00:17:28,725 - [session_7054655e] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-04-30 00:18:37,891 - [N/A] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-30 00:18:50,610 - [session_7054655e] - BankingAgent - INFO - User Input: this is my number 9876543201 (Correlated as Phone Number)
+2026-04-30 00:18:51,606 - [N/A] - BankingAgent - INFO - Callback scheduled successfully
+2026-04-30 22:32:37,448 - [session_c11c604e] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-04-30 22:33:53,285 - [session_c11c604e] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-30 22:34:17,427 - [session_c11c604e] - BankingAgent - INFO - User Input: this is my number 9872353253 (Correlated as Phone Number)
+2026-04-30 22:34:19,587 - [N/A] - BankingAgent - INFO - Callback scheduled successfully
+2026-04-30 23:09:53,981 - [session_7f98b865] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-04-30 23:09:53,982 - [session_7f98b865] - BankingAgent - ERROR - Error: name 'session_context' is not defined
+2026-04-30 23:12:08,735 - [session_6f38e45d] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-04-30 23:13:52,972 - [session_6f38e45d] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-30 23:14:35,622 - [session_6f38e45d] - BankingAgent - INFO - User Input: this is my number 9872353210 (Correlated as Phone Number)
+2026-04-30 23:14:36,873 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9872353210
+2026-04-30 23:27:18,094 - [session_c4ee45fd] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-04-30 23:29:11,207 - [session_c4ee45fd] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-30 23:29:17,890 - [session_c4ee45fd] - BankingAgent - INFO - User Input: this is my number 9872353210 (Correlated as Phone Number)
+2026-04-30 23:29:19,389 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9872353210
+2026-04-30 23:33:52,639 - [session_c9aaf155] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-04-30 23:35:52,613 - [session_c9aaf155] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-30 23:36:13,160 - [session_c9aaf155] - BankingAgent - INFO - User Input: this is my number 9872353210 (Correlated as Phone Number)
+2026-04-30 23:36:14,514 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9872353210
+2026-04-30 23:41:03,001 - [session_1380e894] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-04-30 23:43:03,262 - [session_1380e894] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-30 23:43:16,990 - [session_1380e894] - BankingAgent - INFO - User Input: this is my number 9872353256 (Correlated as Phone Number)
+2026-04-30 23:43:18,158 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9872353256
+2026-04-30 23:47:39,970 - [session_26179dd7] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-04-30 23:49:50,213 - [session_26179dd7] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-04-30 23:50:16,376 - [session_26179dd7] - BankingAgent - INFO - User Input: this is my number 9872353666 (Correlated as Phone Number)
+2026-04-30 23:50:17,592 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9872353666
+2026-05-01 07:52:32,781 - [session_ebe12c6c] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-05-01 07:54:44,290 - [session_ebe12c6c] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-01 07:54:53,444 - [session_ebe12c6c] - BankingAgent - INFO - User Input: this is my number 9872353666 (Correlated as Phone Number)
+2026-05-01 07:54:55,159 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9872353666
+2026-05-01 07:55:59,814 - [session_ebe12c6c] - BankingAgent - INFO - User Input: I want to calculate interest for this FD
+2026-05-01 07:56:20,804 - [session_ebe12c6c] - BankingAgent - INFO - User Input: give me calculation for 5 lakhs for 10 years
+2026-05-01 07:57:11,235 - [session_ebe12c6c] - BankingAgent - INFO - User Input: I own a debit card in this bank and i lost the same
+2026-05-01 07:57:13,102 - [session_ebe12c6c] - tools.ticketing - INFO - Created incident ticket INC-74689 for issue: Lost debit card reported by customer.
+2026-05-01 07:57:13,106 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9872353666
+2026-05-01 08:58:54,188 - [session_7c38523e] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-05-01 09:01:04,630 - [session_7c38523e] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-01 09:01:24,919 - [session_7c38523e] - BankingAgent - INFO - User Input: this is my number 9872353212 (Correlated as Phone Number)
+2026-05-01 09:01:26,322 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9872353212
+2026-05-01 15:25:03,754 - [session_8940da52] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-05-01 15:27:15,477 - [session_8940da52] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-01 15:27:37,620 - [session_8940da52] - BankingAgent - INFO - User Input: this is my number 98723532432 (Correlated as Phone Number)
+2026-05-01 15:27:38,979 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 98723532432
+2026-05-01 15:51:06,360 - [session_721cbb30] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-05-01 15:53:17,268 - [session_721cbb30] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-01 15:53:37,265 - [session_721cbb30] - BankingAgent - INFO - User Input: this is my number 98723532534 (Correlated as Phone Number)
+2026-05-01 15:53:38,498 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 98723532534
+2026-05-01 15:57:36,305 - [session_e7f2939c] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-05-01 15:59:00,839 - [session_e7f2939c] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-01 15:59:47,795 - [session_e7f2939c] - BankingAgent - INFO - User Input: this is my number 9878456898 (Correlated as Phone Number)
+2026-05-01 15:59:49,025 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9878456898
+2026-05-01 16:27:47,721 - [session_f87e3501] - BankingAgent - INFO - User Input: I want to open a FD account and want to know more about the product from your bank
+2026-05-01 16:30:08,588 - [session_f87e3501] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-01 16:30:32,463 - [session_f87e3501] - BankingAgent - INFO - User Input: this is my number 98723532432 (Correlated as Phone Number)
+2026-05-02 05:49:10,910 - [session_2c9eac25] - BankingAgent - INFO - User Input: I want to open a savings account in your bank
+2026-05-02 05:49:21,346 - [session_2c9eac25] - BankingAgent - INFO - User Input: 9876594870 (Correlated as Phone Number)
+2026-05-02 05:49:23,503 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9876594870
+2026-05-02 05:49:40,766 - [session_2c9eac25] - BankingAgent - INFO - User Input: can you let me know the details of the savings account available
+2026-05-02 05:51:50,223 - [session_2c9eac25] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 05:52:30,265 - [N/A] - BankingAgent - INFO - Feedback updated for session session_2c9eac25: you are taking very long to respond questions regarding banking products
+2026-05-02 05:52:59,681 - [session_2c9eac25] - BankingAgent - INFO - User Input: I lost my current account [ACCOUNT_REDACTED] debit card
+2026-05-02 05:52:59,681 - [session_2c9eac25] - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-05-02 05:53:16,958 - [session_2c9eac25] - BankingAgent - INFO - User Input: I lost my current account debit card
+2026-05-02 05:53:19,138 - [session_2c9eac25] - tools.ticketing - INFO - Created incident ticket INC-86588 for issue: User reported a lost current account debit card.
+2026-05-02 06:11:50,620 - [session_193587eb] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank 
+2026-05-02 06:13:54,428 - [session_193587eb] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 06:14:49,880 - [session_193587eb] - BankingAgent - INFO - User Input: is there charges if i opt to get cheque and ATM card 
+2026-05-02 06:15:21,396 - [session_193587eb] - BankingAgent - INFO - User Input: what is the fees if i lost my ATM card 
+2026-05-02 06:15:56,573 - [session_193587eb] - BankingAgent - INFO - User Input: this is my phone number 986594098
+2026-05-02 06:16:17,450 - [session_193587eb] - BankingAgent - INFO - User Input: 9087654320 (Correlated as Phone Number)
+2026-05-02 06:16:18,635 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9087654320
+2026-05-02 06:16:40,675 - [N/A] - BankingAgent - INFO - Feedback updated for session session_193587eb: when getting banking products . you are responding very slowly
+2026-05-02 06:25:46,858 - [session_e47f67be] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 06:25:53,461 - [session_7ca96b8e] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 06:27:45,406 - [session_e47f67be] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 06:27:46,223 - [session_7ca96b8e] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 06:28:33,003 - [session_7ca96b8e] - BankingAgent - INFO - User Input: I want to open the Youth saver account
+2026-05-02 06:28:41,609 - [session_7ca96b8e] - BankingAgent - INFO - User Input: 9876543765 (Correlated as Phone Number)
+2026-05-02 06:28:43,804 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9876543765
+2026-05-02 06:28:55,887 - [session_7ca96b8e] - BankingAgent - INFO - User Input: what are the documents i need to keep it ready
+2026-05-02 06:28:57,160 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9876543765
+2026-05-02 06:29:25,334 - [N/A] - BankingAgent - INFO - Feedback updated for session session_7ca96b8e: you are a good bot
+2026-05-02 06:29:51,562 - [session_7ca96b8e] - BankingAgent - INFO - User Input: I lost my current account debit card 
+2026-05-02 06:29:53,591 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 9876543765
+2026-05-02 06:29:53,594 - [session_7ca96b8e] - tools.ticketing - INFO - Created incident ticket INC-30462 for issue: User reported a lost current account debit card.
+2026-05-02 06:40:39,647 - [session_37b07c0c] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 06:41:49,407 - [session_37b07c0c] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 06:42:08,854 - [session_37b07c0c] - BankingAgent - INFO - User Input: I want to open the savings account
+2026-05-02 06:42:15,670 - [session_37b07c0c] - BankingAgent - INFO - User Input: 8765849384 (Correlated as Phone Number)
+2026-05-02 06:42:16,792 - [Unknown_Session] - LeadCapture - INFO - Callback scheduled successfully for 8765849384
+2026-05-02 06:49:25,914 - [session_8c6df0f0] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 06:50:33,240 - [session_8c6df0f0] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 06:50:55,581 - [session_8c6df0f0] - BankingAgent - INFO - User Input: give me more details of different products you have in this category 
+2026-05-02 06:51:46,773 - [session_8c6df0f0] - BankingAgent - INFO - User Input: I want to open the senior privilege account
+2026-05-02 06:51:53,167 - [session_8c6df0f0] - BankingAgent - INFO - User Input: 8765489765 (Correlated as Phone Number)
+2026-05-02 06:51:54,301 - [Unknown_Session] - LeadCapture - INFO - Callback scheduled successfully for 8765489765
+2026-05-02 07:06:45,572 - [session_f9b4d684] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 07:06:45,573 - [session_f9b4d684] - BankingAgent - ERROR - Error: Missing keys ['active_session_id'] in config['configurable'] Expected keys are ['active_session_id'].When using via .invoke() or .stream(), pass in a config; e.g., chain.invoke({'input': 'foo'}, {'configurable': {'active_session_id': '[your-value-here]'}})
+2026-05-02 07:14:41,992 - [session_be0fee94] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 07:14:41,996 - [session_be0fee94] - BankingAgent - ERROR - Error: Missing keys ['active_session_id'] in config['configurable'] Expected keys are ['active_session_id'].When using via .invoke() or .stream(), pass in a config; e.g., chain.invoke({'input': 'foo'}, {'configurable': {'active_session_id': '[your-value-here]'}})
+2026-05-02 07:27:11,717 - [session_1ef87228] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 07:28:22,582 - [session_1ef87228] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 07:28:37,892 - [session_1ef87228] - BankingAgent - INFO - User Input: 8765487654 (Correlated as Phone Number)
+2026-05-02 07:28:37,894 - [session_1ef87228] - BankingAgent - INFO - Implicit Callback Lead Saved: 8765487654
+2026-05-02 07:28:39,243 - [Unknown_Session] - LeadCapture - INFO - Callback scheduled successfully for 8765487654
+2026-05-02 07:33:32,569 - [session_e7315b9e] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 07:34:42,009 - [session_e7315b9e] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 07:38:07,208 - [session_e7315b9e] - BankingAgent - INFO - User Input: i want to open
+2026-05-02 07:38:13,669 - [session_e7315b9e] - BankingAgent - INFO - User Input: 9876543657 (Correlated as Phone Number)
+2026-05-02 07:38:13,673 - [session_e7315b9e] - BankingAgent - INFO - Implicit Callback Lead Saved: 9876543657
+2026-05-02 07:38:15,379 - [session_e7315b9e] - LeadCapture - INFO - Callback scheduled successfully for 9876543657
+2026-05-02 07:48:09,156 - [session_629219f3] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 07:49:18,482 - [session_629219f3] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 07:51:07,360 - [session_629219f3] - BankingAgent - INFO - User Input: 8765478765 (Correlated as Phone Number)
+2026-05-02 07:51:09,346 - [N/A] - LeadCapture - INFO - Callback scheduled successfully for 8765478765
+2026-05-02 08:28:47,247 - [session_b452e108] - BankingAgent - INFO - User Input: I want to know about the savings account in your bank
+2026-05-02 08:29:59,990 - [session_b452e108] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 08:30:09,369 - [session_b452e108] - BankingAgent - INFO - User Input: 9876547656 (Correlated as Phone Number)
+2026-05-02 08:30:09,370 - [session_b452e108] - BankingAgent - INFO - Implicit Callback Lead Saved: 9876547656
+2026-05-02 08:30:10,456 - [session_b452e108] - LeadCapture - INFO - Callback scheduled successfully for 9876547656
+2026-05-02 08:34:54,711 - [pytest_session_001] - BankingAgent - INFO - User Input: I want to open a mutual fund account
+2026-05-02 08:34:56,120 - [pytest_session_001] - BankingAgent - INFO - User Input: 9876543210 (Correlated as Phone Number)
+2026-05-02 08:34:56,120 - [pytest_session_001] - BankingAgent - INFO - Implicit Callback Lead Saved: 9876543210
+2026-05-02 08:34:57,077 - [pytest_session_001] - LeadCapture - INFO - Callback scheduled successfully for 9876543210
+2026-05-02 08:34:58,328 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-76327 for issue: I lost my credit card
+2026-05-02 16:29:47,813 - [unregistered_id] - BankingAgent - INFO - User Input: Hello
+2026-05-02 16:29:50,573 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-12215 for issue: I lost my credit card
+2026-05-02 16:32:07,748 - [unregistered_id] - BankingAgent - INFO - User Input: Hello
+2026-05-02 16:32:07,845 - [unregistered_id] - BankingAgent - ERROR - Error: 1 validation error for Generation
+text
+  Input should be a valid string [type=string_type, input_value=<MagicMock name='ChatOpen...)()' id='2314726388272'>, input_type=MagicMock]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2026-05-02 16:32:08,540 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-23837 for issue: I lost my credit card
+2026-05-02 16:51:21,236 - [fake_id] - BankingAgent - INFO - User Input: Hello
+2026-05-02 16:51:21,261 - [fake_id] - BankingAgent - ERROR - Error: 1 validation error for Generation
+text
+  Input should be a valid string [type=string_type, input_value=<MagicMock name='ChatOpen...)()' id='1999423320624'>, input_type=MagicMock]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2026-05-02 16:51:21,391 - [default_user] - BankingAgent - INFO - User Input: Check my account [ACCOUNT_REDACTED]
+2026-05-02 16:51:21,391 - [default_user] - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-05-02 16:51:21,470 - [N/A] - BankingAgent - INFO - Feedback updated for session default_user: Polite
+2026-05-02 16:51:22,054 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-10634 for issue: I lost my credit card
+2026-05-02 17:02:59,752 - [fake_id] - BankingAgent - INFO - User Input: Hello
+2026-05-02 17:02:59,773 - [fake_id] - BankingAgent - ERROR - Error: 1 validation error for Generation
+text
+  Input should be a valid string [type=string_type, input_value=<MagicMock name='ChatOpen...)()' id='1760700969520'>, input_type=MagicMock]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2026-05-02 17:02:59,926 - [default_user] - BankingAgent - INFO - User Input: Check my account [ACCOUNT_REDACTED]
+2026-05-02 17:02:59,926 - [default_user] - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-05-02 17:03:00,136 - [N/A] - BankingAgent - INFO - Feedback updated for session default_user: Polite
+2026-05-02 17:03:00,895 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-30086 for issue: I lost my credit card
+2026-05-02 17:04:06,221 - [unregistered_fake_id] - BankingAgent - INFO - User Input: Hello
+2026-05-02 17:04:06,249 - [unregistered_fake_id] - BankingAgent - ERROR - Error: 1 validation error for Generation
+text
+  Input should be a valid string [type=string_type, input_value=<MagicMock name='ChatOpen...)()' id='2129247449648'>, input_type=MagicMock]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2026-05-02 17:04:06,384 - [valid_user_001] - BankingAgent - INFO - User Input: Check my account [ACCOUNT_REDACTED]
+2026-05-02 17:04:06,384 - [valid_user_001] - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-05-02 17:04:06,396 - [valid_user_001] - BankingAgent - INFO - User Input: My number is [ACCOUNT_REDACTED]
+2026-05-02 17:04:06,396 - [valid_user_001] - BankingAgent - INFO - Blocked execution due to account number presence.
+2026-05-02 17:04:06,435 - [N/A] - BankingAgent - INFO - Feedback updated for session valid_user_001: Helpful
+2026-05-02 17:04:06,435 - [valid_user_001] - BankingAgent - INFO - User Input: Trigger Error
+2026-05-02 17:04:06,436 - [valid_user_001] - BankingAgent - ERROR - Error: API Failure
+2026-05-02 17:04:06,449 - [valid_user_001] - BankingAgent - INFO - User Input: Hi
+2026-05-02 17:04:06,966 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-97890 for issue: I lost my credit card
+2026-05-02 17:06:01,754 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-86893 for issue: I lost my credit card
+2026-05-02 17:06:54,863 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-22286 for issue: I lost my credit card
+2026-05-02 17:07:44,844 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-56576 for issue: I lost my credit card
+2026-05-02 17:08:23,886 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-13820 for issue: I lost my credit card
+2026-05-02 17:09:31,041 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-13649 for issue: I lost my credit card
+2026-05-02 17:10:19,475 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-72426 for issue: I lost my credit card
+2026-05-02 17:11:06,649 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-70320 for issue: I lost my credit card
+2026-05-02 17:11:54,817 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-29931 for issue: I lost my credit card
+2026-05-02 17:12:46,799 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-52959 for issue: I lost my credit card
+2026-05-02 17:13:30,701 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-92936 for issue: I lost my credit card
+2026-05-02 17:14:15,089 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-37329 for issue: I lost my credit card
+2026-05-02 18:13:52,511 - [session_ea04ba48] - BankingAgent - INFO - User Input: I want to calculate the interest rates for FD and RD and let me know which is the better option for me. 
+2026-05-02 18:16:38,511 - [session_ea04ba48] - BankingAgent - INFO - User Input: I currently have 1 Lakhs rupees and i can contribute monthly 15000 rupes  . . give me the best option based on your banks interest rate
+2026-05-02 18:18:40,585 - [session_ea04ba48] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 18:19:50,522 - [session_ea04ba48] - BankingAgent - INFO - User Input: calculate and let me know the final amount for these both options
+2026-05-02 18:20:51,518 - [session_ea04ba48] - BankingAgent - INFO - User Input: ok. what are the documents needed to open the FD account 
+2026-05-02 18:21:18,054 - [session_ea04ba48] - BankingAgent - INFO - User Input: how i can pay the amount to open the FD account
+2026-05-02 18:24:26,398 - [N/A] - BankingAgent - INFO - Feedback updated for session session_ea04ba48: as a feed back. you always responding that i have a bank account with your bank. but I dont have it.. kindly give generic instructions if i am not stating explicitly that i have a account with the bank
+2026-05-02 18:24:41,907 - [session_ea04ba48] - BankingAgent - INFO - User Input: how can i pay the amount to open the FD account
+2026-05-02 18:26:42,829 - [N/A] - BankingAgent - INFO - Feedback updated for session session_ea04ba48: I like you to ask my name and respond me referring that name. I feel happy if you do the same
+2026-05-02 18:27:35,454 - [session_ea04ba48] - BankingAgent - INFO - User Input: how can i close the FD account before 5 years
+2026-05-02 18:27:49,247 - [session_ea04ba48] - BankingAgent - INFO - User Input: my name is subramani
+2026-05-02 18:28:50,426 - [session_ea04ba48] - BankingAgent - INFO - User Input: instead of FD .. whether it will be better to open a mutual fund and invest in that .. what is the basic difference between a FD and mutual funds
+2026-05-02 18:29:25,113 - [session_ea04ba48] - BankingAgent - INFO - User Input: do your bank have any investments for gold
+2026-05-02 18:30:06,811 - [session_ea04ba48] - BankingAgent - INFO - User Input: why you are not referring my name
+2026-05-02 18:30:51,774 - [session_ea04ba48] - BankingAgent - INFO - User Input: i have some gold and i like to pledge and get gold loans from your bank and invest that amount in a FD 
+2026-05-02 18:31:00,983 - [session_ea04ba48] - BankingAgent - INFO - User Input: 9876547654 (Correlated as Phone Number)
+2026-05-02 18:31:00,983 - [session_ea04ba48] - BankingAgent - INFO - Implicit Callback Lead Saved: 9876547654
+2026-05-02 18:31:02,195 - [session_ea04ba48] - LeadCapture - INFO - Callback scheduled successfully for 9876547654
+2026-05-02 18:31:25,067 - [session_ea04ba48] - BankingAgent - INFO - User Input: but whether your bank will provide jwell loans
+2026-05-02 18:31:26,368 - [session_ea04ba48] - LeadCapture - INFO - Callback scheduled successfully for 9876547654
+2026-05-02 18:31:42,229 - [session_ea04ba48] - BankingAgent - INFO - User Input: give me interest rates for this loan 
+2026-05-02 18:31:44,990 - [session_ea04ba48] - LeadCapture - INFO - Callback scheduled successfully for 9876547654
+2026-05-02 18:32:30,098 - [session_ea04ba48] - BankingAgent - INFO - User Input: ok. I already have a current account in your bank and I lost its ATM card .. how to inform your bank 
+2026-05-02 18:32:32,318 - [session_ea04ba48] - tools.ticketing - INFO - Created incident ticket INC-16648 for issue: Customer lost ATM card and needs urgent assistance.
+2026-05-02 18:32:32,321 - [session_ea04ba48] - LeadCapture - INFO - Callback scheduled successfully for 9876547654
+2026-05-02 20:38:24,398 - [session_3ba9742d] - BankingAgent - INFO - User Input: Hi I am Subramani 
+2026-05-02 20:38:45,440 - [session_3ba9742d] - BankingAgent - INFO - User Input: I want to know about personal loans in your bank 
+2026-05-02 20:40:12,146 - [session_3ba9742d] - tools.rag_tool - INFO - Knowledge base initialized with 2284 document chunks.
+2026-05-02 20:41:03,746 - [N/A] - BankingAgent - INFO - Feedback updated for session session_3ba9742d: Can you speak to me like friend. I will be happy
+2026-05-02 20:41:18,771 - [session_3ba9742d] - BankingAgent - INFO - User Input: on what basis i can ensure that i can avail this loan
+2026-05-02 20:42:08,706 - [session_3ba9742d] - BankingAgent - INFO - User Input: suggest me as friend.. whether there are lower personal loans in the market or your bank is the best
+2026-05-02 20:55:58,763 - [session_24886ca2] - BankingAgent - INFO - User Input: I want to know about personal loans in your bank
+2026-05-02 20:55:58,839 - [session_24886ca2] - BankingAgent - ERROR - Error: "Input to ChatPromptTemplate is missing variables {'session_fb_adjustment'}.  Expected: ['agent_scratchpad', 'chat_history', 'input', 'session_fb_adjustment'] Received: ['input', 'session_feedback', 'chat_history', 'intermediate_steps', 'agent_scratchpad']\nNote: if you intended {session_fb_adjustment} to be part of the string and not a variable, please escape it with double curly braces like: '{{session_fb_adjustment}}'.\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT "
+2026-05-02 21:09:28,411 - [session_8fe3e008] - BankingAgent - INFO - User Input: I want to know about personal loans in your bank
+2026-05-02 21:11:17,475 - [session_8fe3e008] - tools.rag_tool - INFO - Knowledge base initialized and saved with 2284 document chunks.
+2026-05-02 21:11:55,319 - [session_8fe3e008] - BankingAgent - INFO - User Input: on what basis i can ensure that i can avail this loan
+2026-05-02 21:12:20,300 - [session_8fe3e008] - BankingAgent - INFO - User Input: give the details on the home loan as well 
+2026-05-02 21:13:02,217 - [N/A] - BankingAgent - INFO - Feedback updated for session session_8fe3e008: your response for any banking queries is very slow
+2026-05-02 21:13:11,878 - [session_8fe3e008] - BankingAgent - INFO - User Input: I want to open a home loan account
+2026-05-02 21:13:21,032 - [session_8fe3e008] - BankingAgent - INFO - User Input: 8474648494 (Correlated as Phone Number)
+2026-05-02 21:13:21,033 - [session_8fe3e008] - BankingAgent - INFO - Implicit Callback Lead Saved: 8474648494
+2026-05-02 21:13:21,972 - [session_8fe3e008] - LeadCapture - INFO - Callback scheduled successfully for 8474648494
+2026-05-02 21:15:53,944 - [session_2c0e8f74] - BankingAgent - INFO - User Input: Give me details about the savings account in your bank 
+2026-05-02 21:15:55,454 - [session_2c0e8f74] - tools.rag_tool - INFO - Loaded existing FAISS index from disk.
+2026-05-02 21:22:16,879 - [session_f9398c0e] - BankingAgent - INFO - User Input: Give me details about the savings account in your bank
+2026-05-02 21:22:18,175 - [session_f9398c0e] - tools.rag_tool - INFO - Loaded existing FAISS index from disk.
+2026-05-02 21:22:48,964 - [N/A] - tools.rag_tool - INFO - Refreshing knowledge base from PDFs...
+2026-05-02 21:24:20,591 - [N/A] - tools.rag_tool - INFO - Knowledge base refreshed with 2284 chunks.
+2026-05-02 22:17:00,581 - [N/A] - BankingAgent - ERROR - Error loading feedback memory for prompt: Number of passed names did not match number of header fields in the file
+2026-05-02 22:17:01,779 - [N/A] - BankingAgent - ERROR - Error loading feedback memory for prompt: Number of passed names did not match number of header fields in the file
+2026-05-02 22:17:01,805 - [N/A] - BankingAgent - ERROR - Error loading feedback memory for prompt: Number of passed names did not match number of header fields in the file
+2026-05-02 22:17:01,833 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-37880 for issue: I lost my credit card
+2026-05-02 22:18:45,389 - [N/A] - BankingAgent - ERROR - Error loading feedback memory for prompt: Number of passed names did not match number of header fields in the file
+2026-05-02 22:18:45,416 - [N/A] - BankingAgent - ERROR - Error loading feedback memory for prompt: Number of passed names did not match number of header fields in the file
+2026-05-02 22:18:45,425 - [N/A] - BankingAgent - ERROR - Error loading feedback memory for prompt: Number of passed names did not match number of header fields in the file
+2026-05-02 22:18:45,442 - [N/A] - BankingAgent - ERROR - Error loading feedback memory for prompt: Number of passed names did not match number of header fields in the file
+2026-05-02 22:18:45,790 - [N/A] - BankingAgent - ERROR - Error loading feedback memory for prompt: Number of passed names did not match number of header fields in the file
+2026-05-02 22:18:45,797 - [N/A] - BankingAgent - ERROR - Error loading feedback memory for prompt: Number of passed names did not match number of header fields in the file
+2026-05-02 22:18:45,807 - [N/A] - tools.ticketing - INFO - Created incident ticket INC-61026 for issue: I lost my credit card

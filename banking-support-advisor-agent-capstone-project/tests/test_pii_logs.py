@@ -1,5 +1,7 @@
 import pytest
+
 from agents.banking_agent import BankingAgent
+from agents.base_agent import get_logger
 
 @pytest.fixture
 def agent():
